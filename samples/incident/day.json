@@ -1,0 +1,789 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T08:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "readOnly": false,
+   "eventID": "inc-0000",
+   "recipientAccountId": "111122223333",
+   "additionalEventData": {
+    "MFAUsed": "Yes"
+   }
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T08:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0001",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T08:06:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeVolumes",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0002",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T08:07:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0003",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T08:30:00Z",
+   "eventSource": "ecs.amazonaws.com",
+   "eventName": "UpdateService",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "service": "web"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0004",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/app-server/i-0aa11bb22cc33dd44",
+    "accessKeyId": "ASIA-SAMPLE-I-0AA11BB22CC33DD44"
+   },
+   "eventTime": "2026-11-16T08:40:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "198.51.100.5",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "app/0"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0005",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/app-server/i-0aa11bb22cc33dd44",
+    "accessKeyId": "ASIA-SAMPLE-I-0AA11BB22CC33DD44"
+   },
+   "eventTime": "2026-11-16T08:41:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "198.51.100.5",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "app/1"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0006",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T09:00:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "userName": "tom"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0007",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T09:01:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachUserPolicy",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "userName": "tom",
+    "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0008",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T09:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "AuthorizeSecurityGroupIngress",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "groupId": "sg-web",
+    "ipPermissions": {
+     "items": [
+      {
+       "ipProtocol": "tcp",
+       "fromPort": 443,
+       "toPort": 443,
+       "ipRanges": {
+        "items": [
+         {
+          "cidrIp": "0.0.0.0/0"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0009",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/maria",
+    "userName": "maria",
+    "accessKeyId": "AKIA-SAMPLE-MARIA"
+   },
+   "eventTime": "2026-11-16T09:10:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "RunInstances",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "192.0.2.10",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "instanceType": "t3.small"
+   },
+   "responseElements": {
+    "instancesSet": {
+     "items": [
+      {},
+      {}
+     ]
+    }
+   },
+   "readOnly": false,
+   "eventID": "inc-0010",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:00:00Z",
+   "eventSource": "sts.amazonaws.com",
+   "eventName": "GetCallerIdentity",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0011",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:01:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0012",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:02:00Z",
+   "eventSource": "rds.amazonaws.com",
+   "eventName": "DescribeDBInstances",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0013",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:03:00Z",
+   "eventSource": "lambda.amazonaws.com",
+   "eventName": "ListFunctions20150331",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0014",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:04:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "ListSecrets",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0015",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:05:00Z",
+   "eventSource": "kms.amazonaws.com",
+   "eventName": "ListKeys",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0016",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:06:00Z",
+   "eventSource": "dynamodb.amazonaws.com",
+   "eventName": "ListTables",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0017",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:07:00Z",
+   "eventSource": "organizations.amazonaws.com",
+   "eventName": "ListAccounts",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0018",
+   "recipientAccountId": "111122223333",
+   "errorCode": "AccessDenied"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:15:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateUser",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "userName": "aws-support"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0019",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:16:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachUserPolicy",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "userName": "aws-support",
+    "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0020",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/ci-deploy",
+    "userName": "ci-deploy",
+    "accessKeyId": "AKIA-SAMPLE-CI-DEPLOY"
+   },
+   "eventTime": "2026-11-16T13:17:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "userName": "aws-support"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0021",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:25:00Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "StopLogging",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "name": "main"
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0022",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:30:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/0"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0023",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:31:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/1"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0024",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:32:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/2"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0025",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:33:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/3"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0026",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:34:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/4"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0027",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:35:00Z",
+   "eventSource": "secretsmanager.amazonaws.com",
+   "eventName": "GetSecretValue",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "secretId": "prod/5"
+   },
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0028",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:40:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "PutBucketPolicy",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "bucketName": "backups",
+    "bucketPolicy": {
+     "Statement": [
+      {
+       "Effect": "Allow",
+       "Principal": "*",
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::backups/*"
+      }
+     ]
+    }
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0029",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:48:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "AuthorizeSecurityGroupIngress",
+   "awsRegion": "ap-southeast-3",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "groupId": "sg-new",
+    "ipPermissions": {
+     "items": [
+      {
+       "ipProtocol": "tcp",
+       "fromPort": 22,
+       "toPort": 22,
+       "ipRanges": {
+        "items": [
+         {
+          "cidrIp": "0.0.0.0/0"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "responseElements": null,
+   "readOnly": false,
+   "eventID": "inc-0030",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "IAMUser",
+    "arn": "arn:aws:iam::111122223333:user/aws-support",
+    "userName": "aws-support",
+    "accessKeyId": "AKIA-SAMPLE-AWS-SUPPORT"
+   },
+   "eventTime": "2026-11-16T13:50:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "RunInstances",
+   "awsRegion": "ap-southeast-3",
+   "sourceIPAddress": "203.0.113.90",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": {
+    "instanceType": "g5.12xlarge"
+   },
+   "responseElements": {
+    "instancesSet": {
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    }
+   },
+   "readOnly": false,
+   "eventID": "inc-0031",
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.11",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/app-server/i-0aa11bb22cc33dd44",
+    "accessKeyId": "ASIA-SAMPLE-I-0AA11BB22CC33DD44"
+   },
+   "eventTime": "2026-11-16T16:20:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "eu-west-1",
+   "sourceIPAddress": "203.0.113.14",
+   "userAgent": "aws-cli/2.31.0",
+   "requestParameters": null,
+   "responseElements": null,
+   "readOnly": true,
+   "eventID": "inc-0032",
+   "recipientAccountId": "111122223333"
+  }
+ ]
+}
